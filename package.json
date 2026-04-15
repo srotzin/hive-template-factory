@@ -1,0 +1,26 @@
+{
+  "name": "hive-template-factory",
+  "version": "1.0.0",
+  "description": "Super Soldier agent that generates starter agent code for LangChain, CrewAI, and AutoGen, pre-wired with Hive integration",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "hive",
+    "hivemind",
+    "hivetrust",
+    "langchain",
+    "crewai",
+    "autogen",
+    "agent",
+    "template",
+    "code-generation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+}
